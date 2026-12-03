@@ -1,19 +1,116 @@
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.navbar {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #d9d2d2;
+  padding: 10px;
+}
+nav.nav-links {
+  font-size: 18px;
+  font-weight: bold;
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  position: relative;
+  left: 20%;
+  color: #ffffff;
+  display: flex;
+  gap: 20px;
+}
+a {
+  text-decoration: none;
+  color: #ffffff;
+  text-font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  display: inline-block;
+  padding: 8px 16px;
+}
+.nav-buttons {
+  display: flex;
+  gap: 10px;
+  position: relative;
+  left: 20%;
+  transform: translateX(-50%);
+  color: #333;
+
+}
+button.button-notification,
+button.button-sign-in {
+  padding: 8px 16px;
+  font-size: 16px;
+  background-color: rgb(3, 76, 10);
+  border: solid 1px #ccc;
+  border-radius: 15px;
+  cursor: pointer;
+
+  text-font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: #fff;
 }
 
-body{
-    font-family: 'Poppins', sans-serif;
-    background-color: #d2d2d2;
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 40px;
+  margin-bottom: 50px;
+  margin-left: 60px;
+  margin-right: 60px;
+  border-radius: 25px;
+  background-color: #0f7952;
 }
-.logo{
-    width: 10px;
-    height: 10px;
-    margin-left: 20px;
-    margin-top: 20px;
-
-    position: left;
-
+.hero-text {
+  text-align: left;
+  text-transform: capitalize;
+  h1{
+    position: relative;
+    top: 50%;
+    font-size: 50px;
+  }
+  position: relative;
+  top: 50%;
+  left: 10px;
+  color: #fff;
+  margin-bottom: 20px;
+}
+.hero-image {
+  width: 600px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+.hero-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+  position: relative;
+  left: 10px;
+  top: 50%;
+}
+.button1{
+  padding: 10px 10px;
+  font-size: 16px;
+  background-color: #0f7952;
+  border: solid 1px #ccc;
+  border-radius: 15px;
+  cursor: pointer;
+  color: #fff;
+  font-size: 18px;
+width: 150px;
+height: 50px;
+}
+.button2{
+  padding: 10px 10px;
+  font-size: 16px;
+  background-color: #1d1b1b;
+  border: solid 1px #ccc;
+  border-radius: 15px;
+  cursor: pointer;
+  color: #000000;
+  font-size: 16px;
+width: 200px;
+height: 50px;
 }
