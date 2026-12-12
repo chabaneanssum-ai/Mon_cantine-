@@ -3,102 +3,181 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Menu</title>
     <link rel="stylesheet" href="accuell.css">
+    
 </head>
 <body>
-    <header class="navbar">
-        <nav Class="nav-links">
-            <ul class="nav-links">
-                <a href="Accueill.html">Home</a>
-                <a href="Menu.html">Menu</a>
-                <a href="myOrders.html">My Orders</a>
-                <a href="reservation.html">Reservation</a>
-            </ul>
-        </nav>
-        <div class="nav-buttons">
-            <button class="button-notification">notifications</button>
-            <button class="button-sign-in">Sign In</button>
-        </div>
-    </header>
-    <main>
-        
+    <header class="hero">
+        <nav class="menu-bar">
+          <div class="logo">
 
+          </div>
+            <ul class="nav-menu">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Testimonial</a></li>
+                
+                <!-- Élément parent avec sous-menu -->
+                <li>
+                    <a href="#" class="list-M">Menu<i class=" fas fa-caret-down"></a>
+                        
+                        <div class="dropdown-menu">
+                            <ul>
+                                <li><a href="#">Plat</a></li>
+                                <li><a href="#"> Boisson</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li><a href="#">Contact</a></li>    
+         </ul>
+         <div class="bouton-reservation">
+            <button type="submit"> Reservation</button>
+         </div>
+        
+        </nav>
+
+
+    <main class="main-content">
+        
         <section class="hero-section">
-            <div class="hero">
+            <div>
+                
                 
                 <div class="hero-text">
-                    <h4>FRESH FOOD. BETTER CAMPUS DAYS.</h4><br><br>
-                    <h1>Skip the Queue. Enjoy Your <br>
+                    <br><br><h4>FRESH FOOD. BETTER CAMPUS DAYS.</h4><br>
+                    <h1 class="hA">Skip the Queue. Enjoy Your <br>
                         Meal.</h1><br><br>
                     <p>Welcome to our cafeteria! We offer a variety of fresh and 
-                       <br> delicious meals for all your dining needs.</p><br><br>
-                       <button class="button1" href="myOrders.html"> Order Now</a></button>
-                       <button class="button2"><a href="Menu.html">View today's Menu</a></button>
+                       delicious meals<br> for all your dining needs.</p><br><br>
+                      
+                     <div class="ligne"></div>
+
+                     <br><br><p> Scrole Down</p>
                 </div>
-                <img src="photo/2.jpg" alt="Hero Image" class="hero-image">
+               
             </div>
+</header>
+    <section class="atmosphere-section" id="a-propos">
 
-        </section>
-        <section>
-            <div>
-                <p>Open today · 7:30 AM–5:00 PM</p>
-                <p>4 meals available · 90 portions remaining</p>
-                <p>low stock</p>
-                <p>fresh juice available</p>
-            </div>
-
-        </section>
-        <section>
-            <div>
-               <img src="" alt="">
-               <p>available-18 portions left</p>
+        <div class="intro-block">
+            <h2>Des plats prêts quand vous l'êtes </h2>
+            <p>Parcourez notre carte du jour, choisissez votre repas entre nos plats chauds et nos boissons, et passez commande en  quelques clics pour éviterla file d'attente.</p>
+        </div>
+        <article class="feature-card card-1">
+            <img src="photo/10.jpg" alt="drenk">
+            <h3>Cafe au lait</h3>
+            <p>une boisson chaude française traditionnelle, douce et réconfortante, appréciée pour sa texture veloutée et son goût équilibré.</p>
+        </article>
+        <article class="feature-card card-2">
+            <img src="photo/12.jpg" alt="food">
+            <h3> Burger</h3>
+            <p> un sandwich chaud emblématique composé d'un pain rond moelleux coupé en deux</p>
+        </article>
+        <article class="feature-card card-3">
+            <img src="photo/15.jpg" alt="drenk">
+            <h3>Pain au chocolat</h3>
+            <p>viennoiserie française incontournable, dorée et croustillante, renfermant un cœur fondant de chocolat noir.</p>
+        </article>
+        <div class="photo-fixe">
+            <img src="photo/31.png" alt="boisson">
+            <img src="photo/9-2-food-png-file.png" alt="food">
+        </div>
+    </section>
+     <section id="menu-du-jour">
+       <div class="menu-section">
+            <div class="menu-item">
+               <img src="photo/1.jpg" alt="Chicken and Rice">
+               <h6>available-18 portions left</h6>
                <h4>Chicken and Rice</h4>
                <p>Fragrant rice, tender spiced chicken and fresh vegetables.</p>
-               <p>Price: Rs12.99</p>
-               <button><a href="myOrders.html">Order Now</a></button>
+               <div class="price-order"> 
+                    <div class="price">
+                        <p>Rs 12.99</p>
+                    </div>
+                    <button class="button-order"><a href="myOrders.html">Order Now</a></button>
+                </div>
             </div>
-            <div>
-                <p>available-12 portions left</p>
-                <img src="" alt="">
+            <div class="menu-item">
+                <img src="photo/2.jpg" alt="Grilled Salmon">
+                <h6>available-12 portions left</h6>
                 <h4>Grilled Salmon</h4>
                 <p>Freshly grilled salmon served with a side of vegetables.</p>
-                <p>Price: Rs15.99</p>
-                <button><a href="myOrders.html">Order Now</a></button>
+                <div class="price-order">
+                   <div class="price">
+                        <p>Rs 15.99</p>
+                    </div>
+                    <button class="button-order"><a href="myOrders.html">Order Now</a></button>
+                </div>
             </div>
-            <div>
-                <p>available-15 portions left</p>
-                <img src="" alt="">
-                <h4>Vegetarian Pasta</h4>
-                <p>Delicious pasta with a variety of fresh vegetables.</p>
-                <p>Price: Rs10.99</p>
-                <button><a href="myOrders.html">Order Now</a></button>
+            <div class="menu-item">
+                <img src="photo/2.jpg" alt="Grilled Salmon">
+                <h6>available-12 portions left</h6>
+                <h4>Grilled Salmon</h4>
+                <p>Freshly grilled salmon served with a side of vegetables.</p>
+                <div class="price-order">
+                    <div class="price">
+                        <p>Rs 15.99</p>
+                    </div>
+                    <button class="button-order"><a href="myOrders.html">Order Now</a></button>
+                </div>
             </div>
-            <div>
-                <p>low stock-5 portions left</p>
-                <img src="" alt="">
-                <h4>Beef Burger</h4>
-                <p>Juicy beef burger with cheese, lettuce, and tomato.</p>
-                <p>Price: Rs11.99</p>
-                <button><a href="myOrders.html">Order Now</a></button>
             </div>
-        </section>
+        </div>
+        
+            <div class="steps-section">
+                <div class="step1">
+                    <h3>choose your meal</h3>
+                    <p>Browse our menu to find the perfect dish for you!</p>
+                </div>
+                <div class="step2">
+                    <h3>place anorder</h3>
+                    <p>Once you've found your meal, place your order and we'll prepare it for you.</p>
+                </div>
+                <div class="step3">
+                    <h3>collect when ready</h3>
+                    <p>Come to our cafeteria to pick up your meal and enjoy!</p>
+                </div>
+            </div>
+        </section >
         <section>
-            <div>
-                <p>choose your meal</p>
-                <p>Browse our menu to find the perfect dish for you!</p>
-
-                <p>place an order</p>
-                <p>Once you've found your meal, place your order and we'll prepare it for you.</p>
-                
-                <p>collect when ready</p>
-                <p>Come to our cafeteria to pick up your meal and enjoy!</p>
-            </div>
+        <div class="photo-vue">
+            <img src="photo/9.jpg" alt="">
+            <img src="photo/12.jpg" alt="">
+            <img src="photo/25.jpg" alt="">
+            <img src="photo/14.jpg" alt="">
+            <img src="photo/23.jpg" alt="">
+            <img src="photo/8.jpg" alt="">
+        </div>
+        </section>
         </section>
 </main>
-<footer>
-    <p>&copy; 2024 My Cantine. All rights reserved.</p>
-    <p>mon-fri 8:00 AM–5:00 PM Contact us at info@mycafeteria.com or (123) 456-7890</p>
+<footer class="site-footer">
+    <div class="footer-column footer-about">
+        <h2>Mon Cantine</h2>
+        <p>Votre cantine universitaire pour des repas frais, rapides et faciles à commander.</p>
+        <p class="footer-copyright">&copy; 2026 Mon Cantine. Tous droits réservés.</p>
+    </div>
+
+    <div class="footer-column">
+        <h3>Liens rapides</h3>
+        <ul>
+            <li><a href="Accueill.html">Accueil</a></li>
+            <li><a href="Menu.html">Voir le menu</a></li>
+            <li><a href="checkout.html">Commander</a></li>
+            <li><a href="#a-propos">À propos</a></li>
+            <li><a href="#menu-du-jour">Menu du jour</a></li>
+        </ul>
+    </div>
+
+    <div class="footer-column footer-contact">
+        <h3>Nous contacter</h3>
+        <ul>
+            <li><a href="mailto:info@mycafeteria.com">info@mycafeteria.com</a></li>
+            <li><a href="tel:+1234567890">(123) 456-7890</a></li>
+            <li><span>Lundi–vendredi : 8h00–17h00</span></li>
+        </ul>
+    </div>
 </footer>
 </body>
 </html>

@@ -7,30 +7,57 @@
     <link rel="stylesheet" href="menu.css">
 </head>
 <body>
-    <header class="navbar">
-        <nav Class="nav-links">
-            <ul class="nav-links">
-                <a href="Accueill.html">Home</a>
-                <a href="Menu.html">Menu</a>
-                <a href="myOrders.html">My Orders</a>
-                <a href="reservation.html">Reservation</a>
-            </ul>
+     <header class="hero">
+        <nav class="menu-bar">
+          <div class="logo">
+
+          </div>
+            <ul class="nav-menu">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Testimonial</a></li>
+                
+                <!-- Élément parent avec sous-menu -->
+                <li>
+                    <a href="#" class="list-M">Menu<i class=" fas fa-caret-down"></a>
+                        
+                        <div class="dropdown-menu">
+                            <ul>
+                                <li><a href="#">Plat</a></li>
+                                <li><a href="#"> Boisson</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li><a href="#">Contact</a></li>    
+         </ul>
+         <div class="bouton-reservation">
+            <button type="submit"> Reservation</button>
+         </div>
+        
         </nav>
-        <div class="nav-buttons">
-            <button class="button-notification">notifications</button>
-            <button class="button-sign-in">Sign In</button>
-        </div>
-        </header>
-    <main class="containe-menu">
-        <div class="tittre">
+
+
+    <main class="main-content">
+        
+        <section class="hero-section">
             <div>
+                <div class="hero-text">
                 <h1>Today's Menu</h1>
                 <p>Monday,15-oct.freshly prepared meals to keep you energized throughout the day</p>
+                     <div class="ligne"></div>
+                     <br><br><p> Scrole Down</p>
+                </div>
+               
             </div>
-            <div class="nav-buttons" >
-                <button style="background-color:green;color:cornsilk;font-size: 16px; border: solid;border-radius: 15px; padding: 5px 15px 5px 15px; text-decoration:aliceblue;"><a href="">Vieu cart.Rs205</a></button>
-            </div>
+</header>
+    <main class="containe-menu">
             
+            <div class="nav-buttons" >
+                <button type="button" ><a href="">Vieu cart.Rs205</a></button>
+            </div>
+        <div class="recherche">
+            <input type="search" placeholder="Rechercher un menu..." aria-label="Rechercher un menu">
+
         </div>
     <div class="menu-section">
             <div class="menu-item">
@@ -120,9 +147,32 @@
             </div>    
     </div>
     </main>
-    <footer >
-        <p>&copy; 2024 Mon Cantine. All rights reserved.</p>
-        <p>mon-fri 8:00 AM–5:00 PM Contact us at info@mycafeteria.com or (123) 456-7890</p>
-    </footer>     
+    <footer class="site-footer">
+    <div class="footer-column footer-about">
+        <h2>Mon Cantine</h2>
+        <p>Votre cantine universitaire pour des repas frais, rapides et faciles à commander.</p>
+        <p class="footer-copyright">&copy; 2026 Mon Cantine. Tous droits réservés.</p>
+    </div>
+
+    <div class="footer-column">
+        <h3>Liens rapides</h3>
+        <ul>
+            <li><a href="Accueill.html">Accueil</a></li>
+            <li><a href="Menu.html">Voir le menu</a></li>
+            <li><a href="checkout.html">Commander</a></li>
+            <li><a href="#a-propos">À propos</a></li>
+            <li><a href="#menu-du-jour">Menu du jour</a></li>
+        </ul>
+    </div>
+
+    <div class="footer-column footer-contact">
+        <h3>Nous contacter</h3>
+        <ul>
+            <li><a href="mailto:info@mycafeteria.com">info@mycafeteria.com</a></li>
+            <li><a href="tel:+1234567890">(123) 456-7890</a></li>
+            <li><span>Lundi–vendredi : 8h00–17h00</span></li>
+        </ul>
+    </div>
+</footer>    
 </body>
 </html>
