@@ -1,0 +1,283 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+:root {
+  --green: #1e9b67;
+  --green-dark: #14784f;
+  --ink: #18332a;
+  --muted: #65756f;
+  --surface: #ffffff;
+  --page: #f3f7f5;
+  --line: #dde8e3;
+}
+
+body,
+body *,
+button,
+input,
+select,
+textarea {
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background: var(--page);
+  color: var(--ink);
+}
+
+body main :is(h1, h2, h3, h4, h5, h6),
+body .container :is(h1, h2, h3, h4, h5, h6) {
+  color: var(--ink);
+}
+
+body main :is(p, span),
+body .container :is(p, span) {
+  color: var(--muted);
+}
+
+body .hero,
+body .hero :is(h1, h2, h3, h4, h5, h6, p) {
+  color: #ffffff;
+}
+
+/* Same photo overlay and motion on every hero */
+body .hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+body .hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: linear-gradient(rgba(10, 35, 27, 0.78), rgba(10, 35, 27, 0.55));
+  pointer-events: none;
+  animation: hero-overlay 7s ease-in-out infinite alternate;
+}
+
+body .hero > * {
+  position: relative;
+  z-index: 1;
+}
+
+@keyframes hero-overlay {
+  from {
+    opacity: 0.82;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* Shared navigation from My Order */
+.menu-bar {
+  min-height: 80px;
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.menu-bar ul {
+  position: static;
+  right: auto;
+  display: flex;
+  align-items: center;
+  list-style: none;
+}
+
+.menu-bar ul li {
+  position: relative;
+  padding: 10px 18px;
+}
+
+.menu-bar ul li a {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.menu-bar ul li a:hover,
+.menu-bar ul li a:focus-visible {
+  color: #75e8b7;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 180px;
+  padding: 8px 0;
+  background: #17362c;
+  border-radius: 8px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.3);
+  z-index: 1000;
+}
+
+.dropdown:hover > .dropdown-menu,
+.dropdown:focus-within > .dropdown-menu {
+  display: block;
+}
+
+.dropdown-menu ul {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  margin: 0;
+  right: auto;
+}
+
+.dropdown-menu ul li {
+  width: 100%;
+  padding: 0;
+}
+
+.dropdown-menu ul li a {
+  display: block;
+  padding: 11px 16px;
+  white-space: nowrap;
+}
+
+.dropdown-menu ul li a:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+
+.bouton-reservation a {
+  display: inline-flex;
+  min-width: 180px;
+  height: 48px;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #ffffff;
+  border-radius: 6px;
+  background: transparent;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    background 0.25s ease,
+    color 0.25s ease;
+}
+
+.bouton-reservation a:hover,
+.bouton-reservation a:focus-visible {
+  background: #ffffff;
+  color: var(--ink);
+}
+
+/* Registration page has no hero, so keep its navigation compact. */
+body.register-page {
+  display: block;
+  height: auto;
+  min-height: 100vh;
+  padding: 0;
+  background: var(--page);
+}
+
+body.register-page .menu-bar {
+  width: 100%;
+  padding: 0 20px;
+  background: var(--ink);
+}
+
+body.register-page .container {
+  margin: 40px auto;
+}
+
+/* Shared My Order button colors */
+body button:not([disabled]),
+body input[type="submit"] {
+  border: 1px solid var(--green);
+  border-radius: 8px;
+  background: var(--green);
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+body button:not([disabled]):hover,
+body button:not([disabled]):focus-visible,
+body input[type="submit"]:hover,
+body input[type="submit"]:focus-visible {
+  border-color: var(--green-dark);
+  background: var(--green-dark);
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(20, 120, 79, 0.28);
+}
+
+body button:not([disabled]):active,
+body input[type="submit"]:active {
+  transform: translateY(0);
+}
+
+body button a,
+body button a:hover,
+body button a:focus-visible {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+body .button input[type="submit"] {
+  border: 1px solid var(--green);
+  background: var(--green);
+  color: #ffffff;
+}
+
+@media (max-width: 900px) {
+  .menu-bar {
+    flex-wrap: wrap;
+    padding: 16px 0;
+  }
+
+  .nav-menu {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 680px) {
+  .menu-bar {
+    width: min(100% - 24px, 1180px);
+  }
+
+  .menu-bar ul li {
+    padding: 8px 10px;
+  }
+
+  .bouton-reservation a {
+    min-width: 150px;
+  }
+
+  body.register-page .menu-bar {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body .hero::before {
+    animation: none;
+  }
+
+  body button:not([disabled]),
+  body input[type="submit"] {
+    transition: none;
+  }
+}

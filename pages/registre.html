@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <!-- Page metadata and shared styles -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>regitre</title>
+  <link rel="stylesheet" href="../assets/css/registre.css" />
+  <link rel="stylesheet" href="../assets/css/theme.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+</head>
+
+<body class="register-page">
+  <!-- Header: shared navigation -->
+  <nav class="menu-bar">
+    <ul class="nav-menu">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="apropos.html">About Us</a></li>
+      <li><a href="../index.html#testimonial">Testimonial</a></li>
+      <li class="dropdown">
+        <a href="Menu.html" class="list-M">Menu</a>
+        <div class="dropdown-menu">
+          <ul>
+            <li><a href="Menu.html">Plat</a></li>
+            <li><a href="Menu.html">Boisson</a></li>
+          </ul>
+        </div>
+      </li>
+      <li><a href="myOrder.html">My Order</a></li>
+      <li><a href="registre.html">Register</a></li>
+    </ul>
+    <div class="bouton-reservation">
+      <a href="checkout.html">Reservation</a>
+    </div>
+  </nav>
+  <!-- Main content: registration form -->
+  <div class="container">
+    <div class="account">
+      <h1>Create Account</h1>
+      <p>Join the My Canteen community</p>
+    </div>
+    <div class="title">
+      <h1>Personal Information</h1>
+    </div>
+    <form action="#">
+      <div class="user-details">
+        <div class="input-box">
+          <span class="details">Full Name</span>
+          <input type="text" placeholder="Enter your name" required />
+        </div>
+        <div class="input-box">
+          <span class="details">User name</span>
+          <input type="text" placeholder="user name" required />
+        </div>
+        <div class="input-box">
+          <span class="details">Email</span>
+          <input type="text" placeholder="Enter your e-mail" required />
+        </div>
+        <div class="input-box">
+          <span class="details">Phon number</span>
+          <input type="text" placeholder="Enter your Number" required />
+        </div>
+      </div>
+      <div class="title">
+        <h1>University Information</h1>
+      </div>
+
+      <div class="gender-details">
+        <input type="radio" name="gender" id="dot-1" value="student" required />
+        <input type="radio" name="gender" id="dot-2" value="lectuer" required />
+        <input type="radio" name="gender" id="dot-3" value="staf" required />
+        <input type="radio" name="gender" id="dot-4" value="qother" required />
+        <div class="category">
+          <label for="dot-1">
+            <span class="dot one"></span>
+            <span class="gender">Student</span>
+          </label>
+          <label for="dot-2">
+            <span class="dot one"></span>
+            <span class="gender">Lecturer / Teacher</span>
+          </label>
+          <label for="dot-3">
+            <span class="dot one"></span>
+            <span class="gender">Administrative Staff</span>
+          </label>
+          <label for="dot-4">
+            <span class="dot one"></span>
+            <span class="gender">Other University Staff</span>
+          </label>
+        </div>
+        <div class="liste">
+          <label for="lab">faculty*</label>
+          <select name="faculty" id="facult">
+            <option value="desabled"></option>
+            <option value="info">Informatique Appliquer</option>
+            <option value="gema">Genie Mecanique</option>
+            <option value="electronic">Genie Electronique</option>
+            <option value="geniCivil">Genie Civil</option>
+          </select>
+          <label for="lab">Student ID *</label>
+          <input type="text" placeholder="Index number" required />
+        </div>
+
+        <div class="title">
+          <h1>Security</h1>
+        </div>
+        <div class="user-details">
+          <div class="input-box">
+            <span class="details">Password</span>
+            <input type="password" placeholder="Enter your password" required />
+          </div>
+          <div class="input-box">
+            <span class="details">Confirm Password</span>
+            <input type="password" placeholder=" confirm your password" required />
+          </div>
+        </div>
+      </div>
+      <div class="button">
+        <input type="submit" value="Register" />
+      </div>
+    </form>
+  </div>
+</body>
+
+</html>

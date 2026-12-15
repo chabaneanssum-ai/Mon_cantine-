@@ -1,0 +1,460 @@
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+/* Hero background and shared navigation */
+.hero {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.45)),
+    url("../images/36.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: auto;
+  color: white; /* pour que le menu et le texte restent bien lisibles */
+}
+
+.menu-bar {
+  height: 80px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.menu-bar ul {
+  list-style: none;
+  display: flex;
+  position: relative;
+  right: 3cp;
+}
+
+.menu-bar ul li {
+  padding: 10px 30px;
+  position: relative;
+}
+
+.menu-bar ul li a {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  font-size: 20px;
+
+  transition: all 0.3s;
+}
+
+.menu-bar ul li a:hover {
+  color: rgb(30, 233, 11);
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 180px;
+  background-color: #212a26;
+  border-radius: 6px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+  z-index: 1000;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown:hover > .dropdown-menu,
+.dropdown:focus-within > .dropdown-menu {
+  display: block;
+}
+
+.dropdown-menu ul {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  right: auto;
+}
+
+.dropdown-menu ul li {
+  width: 100%;
+  padding: 0;
+}
+
+.dropdown-menu ul li a {
+  display: block;
+  padding: 12px 16px;
+  white-space: nowrap;
+}
+
+.dropdown-menu ul li a:hover {
+  background-color: #333333;
+  color: #ffffff;
+}
+.fac {
+  float: right;
+  margin-left: 10px;
+  padding: 3px;
+}
+.bouton-reservation a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  background-color: transparent;
+  border: solid 2px #ffffff;
+  cursor: pointer;
+  width: 200px;
+  height: 50px;
+  font-size: 16px;
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  font-size: 20px;
+}
+.bouton-reservation a:hover {
+  background-color: rgb(30, 233, 11);
+  color: #ffffff;
+}
+
+/* Hero text */
+.hero-text2 {
+  text-align: center;
+}
+
+.hero-text {
+  margin-top: 40px;
+  text-align: center;
+  text-transform: capitalize;
+  position: relative;
+  top: 80%;
+  left: 10px;
+  bottom: 10px;
+  color: #fff;
+  margin-bottom: 20px;
+}
+.hA {
+  position: relative;
+  top: 40%;
+  font-size: 80px;
+}
+.ligne {
+  background-color: white;
+  align-items: center;
+  width: 1px;
+  height: 100px;
+  position: relative;
+  right: 50%;
+  left: 50%;
+  margin-top: 50px;
+  margin-bottom: 30px;
+}
+
+/* Atmosphere section and feature cards */
+.atmosphere-section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 60px 10px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 210px;
+  row-gap: 0px;
+  align-items: start;
+}
+
+.intro-block {
+  grid-column: 1;
+  grid-row: 1;
+  padding: 0px;
+  margin-bottom: 50px;
+}
+
+.card-1 {
+  grid-column: 1;
+  grid-row: 2/4;
+}
+.card-2 {
+  grid-column: 2;
+  grid-row: 1/3;
+  margin-bottom: 40px;
+}
+.card-3 {
+  grid-column: 2;
+  grid-row: 3/5;
+}
+
+.intro-block h2 {
+  font-size: 2.5rem;
+  line-height: 1.2;
+  margin-bottom: 30px;
+  color: #1a1a1a;
+}
+
+.intro-block p {
+  color: #666;
+  line-height: 1.6;
+}
+
+.feature-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin-bottom: 16px;
+  object-fit: cover;
+}
+
+.feature-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 8px;
+  color: #1a1a1a;
+}
+
+.feature-card p {
+  color: #666;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* --- Responsive (Mobile) --- */
+@media (max-width: 768px) {
+  .atmosphere-section {
+    grid-template-columns: 1fr; /* Tout passe sur 1 seule colonne */
+  }
+
+  /* On annule le placement manuel sur mobile pour que tout s'empile naturellement */
+  .intro-block,
+  .card-1,
+  .card-2,
+  .card-3 {
+    grid-column: 1;
+    grid-row: auto;
+  }
+}
+
+.photo-fixe {
+  grid-column: 1 / 1;
+  position: relative;
+  z-index: 2;
+  width: min(100%, 580px);
+  margin: 10px auto -150px;
+  padding: 0 12px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  align-items: center;
+  transform: translateY(-20px);
+}
+
+.photo-fixe img {
+  display: grid;
+  grid-template-columns: min-content;
+  width: 100%;
+  max-width: 250px;
+  height: auto;
+  object-fit: contain;
+  z-index: 1;
+  filter: drop-shadow(0 12px 18px rgba(24, 51, 42, 0.22));
+}
+
+.photo-fixe img:first-child {
+  justify-self: end;
+  transform: translateY(-10px);
+}
+
+.photo-fixe img:last-child {
+  justify-self: start;
+  transform: translateY(10px);
+}
+
+/* Responsive atmosphere layout */
+@media (max-width: 768px) {
+  /* Overlapping photo composition */
+  .photo-fixe {
+    grid-column: 1;
+    width: calc(100% - 20px);
+    margin: 10px auto -50px;
+    padding: 0 10px;
+    gap: 6px;
+    transform: translateY(-12px);
+  }
+
+  .photo-fixe img:first-child {
+    transform: translateY(-6px);
+  }
+
+  .photo-fixe img:last-child {
+    transform: translateY(6px);
+  }
+}
+
+/* Today's menu cards */
+.menu-section {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  background-color: #212a26;
+  padding: 100px 0 30px 20px;
+}
+
+.menu-item {
+  width: 400px;
+
+  justify-content: space-between;
+  border: solid 1px #ccc;
+  border-radius: 15px;
+  background-color: #e7eeeb;
+}
+.menu-item img {
+  width: 400px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+.menu-item h4 {
+  margin-top: 20px;
+  margin-left: 20px;
+  font-size: 20px;
+}
+.menu-item h6 {
+  margin-top: 20px;
+  margin-left: 20px;
+  font-size: 16px;
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 15px;
+  background-color: #4cde0d85;
+}
+.menu-item p {
+  margin-top: 20px;
+  margin-left: 20px;
+  font-size: 12px;
+  color: #333333cc;
+}
+.price-order {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 40px;
+  margin-bottom: 20px;
+  margin-right: 20px;
+}
+.price-order p {
+  font-size: 20px;
+  color: #0b3c0b;
+}
+
+button.button-order {
+  padding: 5px;
+  font-size: 16px;
+  background-color: #0f7952;
+  border: solid 1px #ccc;
+  border-radius: 15px;
+  cursor: pointer;
+  color: #fff;
+}
+
+/* Steps section */
+.steps-section {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+.steps-section {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.45)),
+    url("../images/having-lunch-together 3.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: auto;
+  color: white; /* pour que le menu et le texte restent bien lisibles */
+  padding: 40px;
+}
+.steps-section h3 {
+  font-size: 24px;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  margin-left: 60px;
+  margin-right: 60px;
+}
+.steps-section p {
+  font-size: 12px;
+  color: #979494cc;
+  margin-top: 4px;
+  margin-bottom: 50px;
+  margin-left: 60px;
+  margin-right: 60px;
+}
+
+.photo-vue {
+  display: flexbox;
+  flex-wrap: wrap;
+  width: 50%;
+  grid-template-columns: 1fr;
+  gap: 40px;
+  align-items: center;
+  margin: auto;
+}
+.photo-vue {
+  height: auto;
+  padding: 20px;
+  gap: 20px;
+  align-items: center;
+  justify-content: space-around;
+}
+
+/* Footer */
+.site-footer {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 40px;
+  margin-top: 40px;
+  padding: 50px 60px 10px;
+  background-color: #212a26;
+  color: #ffffff;
+}
+
+.footer-column h2,
+.footer-column h3 {
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.footer-column p,
+.footer-column a,
+.footer-column span {
+  color: #d4ddd9;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.footer-column ul {
+  list-style: none;
+}
+
+.footer-column li {
+  margin-bottom: 10px;
+}
+
+.footer-column a {
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-column a:hover {
+  color: #07b0de;
+}
+
+.footer-copyright {
+  margin-top: 24px;
+  font-size: 12px !important;
+}
+
+/* Responsive footer */
+@media (max-width: 768px) {
+  .site-footer {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 40px 24px;
+  }
+}

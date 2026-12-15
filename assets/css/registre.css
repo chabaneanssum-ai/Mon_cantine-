@@ -1,0 +1,183 @@
+/* Reset and page background */
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+body {
+  display: flex;
+  height: 150vh;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #71b7e6, #9b59b6);
+}
+
+/* Registration container and headings */
+.container {
+  max-width: 700px;
+  width: 100%;
+  background: #fff;
+  padding: 25px 30px;
+  border-radius: 5px;
+}
+.account {
+  text-align: center;
+}
+.account h1 {
+  font-size: 36px;
+  margin-bottom: 2px;
+}
+.container .title {
+  font-size: 10px;
+  font-weight: 500;
+  position: relative;
+}
+
+.container .title::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 3px;
+  width: 30px;
+  background: linear-gradient(135deg, hsl(204, 70%, 67%), hsl(283, 39%, 53%));
+}
+
+/* Personal and university form fields */
+.container form .user-details {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+form .user-details .input-box {
+  width: calc(100% / 2 - 20px);
+  margin: 20px 0 12px 0;
+}
+.user-details .input-box .details {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+.user-details .input-box input {
+  height: 45px;
+  width: 100%;
+  outline: none;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  padding-left: 15px;
+  font-size: 16px;
+  border-bottom-width: 2px;
+  transition: all 0.3s ease;
+}
+.user-details .input-box input:focus,
+.user-details .input-box input:valid {
+  border-color: #9b59b6;
+}
+
+/* Gender and university role choices */
+form .gender-details .gender-title {
+  font-size: 20px;
+  font-weight: 500;
+}
+.gender-details > input[type="radio"] {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+form .gender-details .category {
+  display: flex;
+
+  margin: 14px 0;
+  justify-content: space-between;
+}
+
+.gender-details .category label {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.gender-details .category .dot {
+  background-color: #fff;
+  height: 18px;
+  width: 18px;
+  border-radius: 50%;
+  margin-right: 10px;
+  border: 2px solid #9b59b6;
+  transition:
+    background-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+#dot-1:checked ~ .category label[for="dot-1"] .dot,
+#dot-2:checked ~ .category label[for="dot-2"] .dot,
+#dot-3:checked ~ .category label[for="dot-3"] .dot,
+#dot-4:checked ~ .category label[for="dot-4"] .dot {
+  background-color: #9b59b6;
+  box-shadow: inset 0 0 0 4px #fff;
+}
+
+#dot-1:focus-visible ~ .category label[for="dot-1"] .dot,
+#dot-2:focus-visible ~ .category label[for="dot-2"] .dot,
+#dot-1:focus-visible ~ .category label[for="dot-3"] .dot,
+#dot-2:focus-visible ~ .category label[for="dot-4"] .dot {
+  outline: 2px solid #9b59b6;
+  outline-offset: 3px;
+}
+
+/* Faculty and student ID fields */
+.liste {
+  display: grid;
+  padding-bottom: 20px;
+  margin-bottom: 4%;
+}
+.liste input {
+  padding: 8px;
+  border-radius: 4px;
+}
+#facult {
+  border-radius: 4px;
+  margin-top: 1%;
+  margin-bottom: 3%;
+  padding: 8px;
+}
+
+/* Submit button */
+.button {
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
+}
+
+.button input[type="submit"] {
+  width: 100%;
+  min-height: 46px;
+  padding: 12px 24px;
+  border: 0;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #71b7e6, #9b59b6);
+  color: #fff;
+  font-size: 20px;
+  font-weight: 500;
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.button input[type="submit"]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(155, 89, 182, 0.35);
+}
+
+.button input[type="submit"]:active {
+  transform: translateY(0);
+}
+
+.button input[type="submit"]:focus-visible {
+  outline: 3px solid rgba(113, 183, 230, 0.55);
+  outline-offset: 3px;
+}

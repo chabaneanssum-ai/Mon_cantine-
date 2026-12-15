@@ -1,0 +1,272 @@
+/* Reset and base styles */
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+/* Hero background and shared navigation */
+.hero {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.45)),
+    url("../images/chef-standing-in-restaurant-kitchen.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: auto;
+  color: white; /* pour que le menu et le texte restent bien lisibles */
+}
+
+.menu-bar {
+  height: 80px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.menu-bar ul {
+  list-style: none;
+  display: flex;
+  position: relative;
+  right: 3cp;
+}
+
+.menu-bar ul li {
+  padding: 10px 30px;
+  position: relative;
+}
+
+.menu-bar ul li a {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  font-size: 20px;
+
+  transition: all 0.3s;
+}
+
+.menu-bar ul li a:hover {
+  color: rgb(30, 233, 11);
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 180px;
+  background-color: #212a26;
+  border-radius: 6px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+  z-index: 1000;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown:hover > .dropdown-menu,
+.dropdown:focus-within > .dropdown-menu {
+  display: block;
+}
+
+.dropdown-menu ul {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  right: auto;
+}
+
+.dropdown-menu ul li {
+  width: 100%;
+  padding: 0;
+}
+
+.dropdown-menu ul li a {
+  display: block;
+  padding: 12px 16px;
+  white-space: nowrap;
+}
+
+.dropdown-menu ul li a:hover {
+  background-color: #333333;
+  color: #ffffff;
+}
+.fac {
+  float: right;
+  margin-left: 10px;
+  padding: 3px;
+}
+.bouton-reservation a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  background-color: transparent;
+  border: solid 2px #ffffff;
+  cursor: pointer;
+  width: 200px;
+  height: 50px;
+  font-size: 16px;
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  font-size: 20px;
+}
+.bouton-reservation a:hover {
+  background-color: rgb(30, 233, 11);
+  color: #ffffff;
+}
+
+/* Hero text */
+.hero-text2 {
+  text-align: center;
+}
+.hero-text h1 {
+  font-size: 60px;
+
+  margin-bottom: 3%;
+}
+.hero-text {
+  margin-top: 40px;
+  text-align: center;
+  text-transform: capitalize;
+  position: relative;
+  top: 80%;
+  left: 10px;
+  bottom: 10px;
+  color: #fff;
+  margin-bottom: 20px;
+}
+.ligne {
+  background-color: rgb(255, 204, 0);
+  align-items: center;
+  width: 1px;
+  height: 100px;
+  position: relative;
+  right: 50%;
+  left: 50%;
+  margin-top: 50px;
+  margin-bottom: 30px;
+}
+
+/* Story, mission and vision */
+.history {
+  margin-top: 5%;
+  margin-left: 10%;
+  margin-right: 10%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  justify-content: space-around;
+  gap: 15%;
+}
+
+.aboutDaesc p {
+  padding-bottom: 5px;
+}
+.detaille h1 {
+  margin-bottom: 30%;
+  font-size: 60px;
+}
+.detaille h2 {
+  margin-top: 10%;
+  margin-bottom: 2%;
+}
+.aboutDaesc img {
+  position: relative;
+  top: 20%;
+  z-index: 15px;
+}
+
+/* Values */
+.value {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.45)),
+    url("../images/blue-concrete-wall-white-color-texture-background_158595-6450.avif");
+  margin-top: 5%;
+  padding: 50px 60px 10px;
+  color: #fff;
+  display: flex;
+  grid-template-columns: 1fr;
+  align-items: center;
+  justify-content: space-around;
+}
+.value img {
+  width: 200px;
+  height: auto;
+}
+
+/*person*/
+/* Team presentation */
+.sectiom-team {
+  padding: 40px 40px;
+  padding-left: 280px;
+}
+.sectiom-team h1 {
+  padding-bottom: 20px;
+  font-size: 50px;
+}
+.team {
+  display: flex;
+  align-items: center;
+}
+.person img {
+  height: 500px;
+}
+
+/* Footer */
+.site-footer {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 40px;
+  margin-top: 40px;
+  padding: 50px 60px 10px;
+  background-color: #212a26;
+  color: #ffffff;
+}
+
+.footer-column h2,
+.footer-column h3 {
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.footer-column p,
+.footer-column a,
+.footer-column span {
+  color: #d4ddd9;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.footer-column ul {
+  list-style: none;
+}
+
+.footer-column li {
+  margin-bottom: 10px;
+}
+
+.footer-column a {
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-column a:hover {
+  color: #07b0de;
+}
+
+.footer-copyright {
+  margin-top: 24px;
+  font-size: 12px !important;
+}
+
+/* Responsive footer */
+@media (max-width: 768px) {
+  .site-footer {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 40px 24px;
+  }
+}

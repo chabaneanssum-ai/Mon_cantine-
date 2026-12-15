@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- Page metadata and shared styles -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width= initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="../assets/css/accuell.css">
+  <link rel="stylesheet" href="../assets/css/theme.css">
+</head>
+
+<body>
+  <!-- Header: shared navigation -->
+  <header class="hero">
+    <nav class="menu-bar">
+      <div class="logo"></div>
+      <ul class="nav-menu">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="apropos.html">About Us</a></li>
+        <li><a href="../index.html#testimonial">Testimonial</a></li>
+        <li class="dropdown">
+          <a href="Menu.html" class="list-M">Menu <i class="fas fa-caret-down"></i></a>
+          <div class="dropdown-menu">
+            <ul>
+              <li><a href="Menu.html">Plat</a></li>
+              <li><a href="Menu.html">Boisson</a></li>
+            </ul>
+          </div>
+        </li>
+        <li><a href="myOrder.html">My Order</a></li>
+        <li><a href="registre.html">Register</a></li>
+      </ul>
+      <div class="bouton-reservation">
+        <a href="checkout.html">Reservation</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main content: checkout information and order summary -->
+  <main>
+    <section>
+      <div>
+        <h1>Checkout</h1>
+        <h4>Review Your Order</h4>
+
+        <button><a href="myOrder.html">View Cart </a></button>
+      </div>
+
+    </section>
+    <section>
+      <div>
+        <p>Pickup today · 7:30 AM–5:00 PM</p>
+      </div>
+    </section>
+
+    <section>
+      <div>
+        <p>5 meals on today's Menu</p>
+        <p>4 meals available · Quantities updating once ordered</p>
+      </div>
+    </section>
+
+    <section>
+      <div>
+        <h4>Your Order Summary</h4>
+        <!-- Display the items in the cart here -->
+        <ul id="order-summary">
+          <!-- Example item -->
+          <!--
+                    <li>Chicken and Rice - Quantity: 2 - Price: Rs25.98</li>
+                    -->
+        </ul>
+
+        <h4>Total: Rs0.00</h4> <!-- Update this dynamically based on the cart -->
+
+        <button><a href="myOrder.html">View My Order</a></button>
+      </div>
+    </section>
+</body>
+
+</html>
